@@ -16,7 +16,7 @@
 
         <junit.version>5.10.2</junit.version>
         <sonar.projectKey>devopscie2</sonar.projectKey>
-        <sonar.projectName>Simple Calculator</sonar.projectName>
+        <sonar.projectName>devopscie2</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
