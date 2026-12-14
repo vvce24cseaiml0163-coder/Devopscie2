@@ -2,48 +2,32 @@ import java.util.Scanner;
 
 public class calci {
 
+    static int unusedVariable = 100;
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
 
+        int a = 10;
+        int b = 0;
+
         System.out.println("Simple Calculator");
 
-        System.out.print("Enter first number: ");
-        int a = sc.nextInt();
+        System.out.println("Addition: " + (a + b));
 
-        System.out.print("Enter second number: ");
-        int b = sc.nextInt();
+        System.out.println("Subtraction: " + (a - b));
 
-        System.out.println("1. Addition");
-        System.out.println("2. Subtraction");
-        System.out.println("3. Multiplication");
-        System.out.println("4. Division");
+        System.out.println("Multiplication: " + (a * b));
 
-        System.out.print("Enter choice: ");
-        int choice = sc.nextInt();
+        // Intentional division by zero
+        System.out.println("Division: " + (a / b));
 
-        switch (choice) {
-            case 1:
-                System.out.println("Result: " + (a + b));
-                break;
+        if (a == 10) {
+            System.out.println("Value is 10");
+        }
 
-            case 2:
-                System.out.println("Result: " + (a - b));
-                break;
-
-            case 3:
-                System.out.println("Result: " + (a * b));
-                break;
-
-            case 4:
-                if (b != 0)
-                    System.out.println("Result: " + (a / b));
-                else
-                    System.out.println("Cannot divide by zero");
-                break;
-
-            default:
-                System.out.println("Invalid choice");
+        if (a == 10) {
+            System.out.println("Value is still 10");
         }
 
         sc.close();
