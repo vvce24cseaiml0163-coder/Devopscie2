@@ -30,7 +30,7 @@ pipeline {
         stage('SonarQube Analysis') {
             steps {
                 withSonarQubeEnv('SonarQube') {
-                    bat 'mvn sonar:sonar -Dsonar.projectKey=devopscie2'
+                    bat 'mvn sonar:sonar -Dsonar.projectKey=devopscie2 -Dsonar.host.url=http://localhost:9000 -Dsonar.token=%SONAR_AUTH_TOKEN%'
                 }
             }
         }
